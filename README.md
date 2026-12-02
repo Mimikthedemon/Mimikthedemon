@@ -4,6 +4,6 @@
   <img src="https://github.com/Mimikthedemon/Mimikthedemon/blob/main/pony-town-%D0%BC%D0%B8%D0%BC%D0%B8%D0%BA%20%D1%85%D0%BE%D1%80%D0%BE%D1%88%D0%B8%D0%B9%20%D0%BC%D0%B0%D0%BB%D1%8C%D1%87%D0%B8%D0%BA-applause-blinking-padded-4x.gif?raw=true" width="120" />
   <img src="https://github.com/Mimikthedemon/Mimikthedemon/blob/main/pony-town-223%20-%20Pengosolvent-applause-blinking-padded-4x.gif?raw=true" width="120" />
 <img src="https://github.com/Mimikthedemon/Mimikthedemon/blob/main/pony-town-IKNOWWHOIWANTTOTAKEMEHOME-applause-blinking-padded-4x.gif?raw=true" width="120" />
-<img src="ссылка_на_гифку_2.gif" width="120" />
-<img src="ссылка_на_гифку_2.gif" width="120" />
+<img src="https://github.com/Mimikthedemon/Mimikthedemon/blob/main/pony-town-mimAIk-MODEL-355-applause-blinking-padded-4x.gif?raw=true" width="120" />
+
   <br><br>
