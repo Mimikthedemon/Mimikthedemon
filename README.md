@@ -1,5 +1,5 @@
 <div align="center">
-<img src="ссылка_на_гифку_2.gif" width="120" />
+<img src="https://github.com/Mimikthedemon/Mimikthedemon/blob/main/photo_2026-12-02_22-29-13.jpg?raw=true" width="120" />
 
 <br><br><br>
   
