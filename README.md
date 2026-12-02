@@ -18,7 +18,7 @@
 Mimik has been my selfsona for guite long time, love him so much!!
   <div align="center">
     <img src="ссылка_на_гифку_2.gif" width="120" />
-    <img src="ссылка_на_гифку_2.gif" width="120" />
+    <img src="https://github.com/Mimikthedemon/Mimikthedemon/blob/main/photo_2026-12-02_22-28-00.jpg?raw=true" width="120" />
 </details>
 
 
