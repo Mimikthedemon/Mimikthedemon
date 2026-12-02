@@ -58,4 +58,4 @@
 
   <!-- Ряд из картинок/гифок -->
   <img src="https://github.com/Mimikthedemon/Mimikthedemon/blob/main/pony-town-DISCARD%20(toons%20universe)-applause-blinking-padded-4x.gif?raw=true" width="120" />
-  <img src="(https://github.com/Mimikthedemon/Mimikthedemon/blob/main/pony-town-chiptune%20in%20person%20(%20Kitsune%C2%B2)-applause-blinking-padded-4x.gif?raw=true)" width="120" />
+  <img src="[https://github.com/Mimikthedemon/Mimikthedemon/blob/main/pony-town-chiptune%20in%20person%20(%20Kitsune%C2%B2)-applause-blinking-padded-4x.gif?raw=true]" width="120" />
