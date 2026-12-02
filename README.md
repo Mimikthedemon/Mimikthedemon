@@ -22,6 +22,8 @@ Mimik has been my selfsona for guite long time, love him so much!!
     <img src="https://raw.githubusercontent.com/Mimikthedemon/Mimikthedemon/refs/heads/main/pony-town-%D0%BC%D0%B8%D0%BC%D0%B8%D0%BA%20%D1%85%D0%BE%D1%80%D0%BE%D1%88%D0%B8%D0%B9%20%D0%BC%D0%B0%D0%BB%D1%8C%D1%87%D0%B8%D0%BA-applause-blinking-padded-4x.gif" />
     <br>
     his horns are slightly assymetrical on purpose! symbolization of that nobody's perfect! even this little devil
+    <br>
+    fun fact!: i have a lot versions of Mimik. Mimik DJ, Mimik doctor, Mimik emo, etc.
 </details>
 
 
