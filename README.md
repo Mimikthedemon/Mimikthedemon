@@ -13,6 +13,16 @@
 <br><br>
 
 <details>
+  <summary><b>About my selfsona (Mimik)</b></summary>
+  <br>
+Mimik has been my selfsona for guite long time, love him so much!!
+  <div align="center">
+    <img src="ссылка_на_гифку_2.gif" width="120" />
+    <img src="ссылка_на_гифку_2.gif" width="120" />
+</details>
+
+
+<details>
   <summary><b>About me</b></summary>
   <br>
  my name is Mimik! or you can call me Melancholy.
