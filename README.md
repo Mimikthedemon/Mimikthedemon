@@ -63,3 +63,5 @@
   <img src="https://github.com/Mimikthedemon/Mimikthedemon/blob/main/pony-town-King%20Deer%20(PengoSolvent's%20oc)-applause-blinking-padded-4x.gif?raw=true" width="120" />
    <img src="ссылка_на_гифку_1.gif" width="120" />
   <img src="ссылка_на_гифку_2.gif" width="120" />
+     <img src="ссылка_на_гифку_1.gif" width="120" />
+  <img src="ссылка_на_гифку_2.gif" width="120" />
