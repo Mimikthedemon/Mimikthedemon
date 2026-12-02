@@ -9,4 +9,47 @@
 <img src="https://github.com/Mimikthedemon/Mimikthedemon/blob/main/pony-town-%D0%BD%D0%B5%D0%B3%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D1%8B%D0%B9%20%D0%BC%D0%B8%D0%BC%D0%B8%D0%BA-applause-blinking-padded-4x.gif?raw=true" width="120" />
 <img src="ссылка_на_гифку_2.gif" width="120" />
 <img src="ссылка_на_гифку_2.gif" width="120" />
-  <br><br>
+
+<br><br>
+
+<details>
+  <summary><b>About me</b></summary>
+  <br>
+ my name is Mimik! or you can call me Melancholy.
+  im a purple demon, very friendly!
+  im ENFP ambivert.
+  alsoo im demigirl! and pansexual
+</details>
+
+<br>
+
+<details>
+  <summary><b>Interests</b></summary>
+  <br>
+  i love playing pony town! and roblox sometimes...
+  about my interests... i love drawing, making music, making 3D models, and a lot of things...
+  i love listening to music too!!! mostly PengoSolvent and lapfox.
+</details>
+
+<br>
+
+<details>
+  <summary><b>DNI (Do Not Interact)</b></summary>
+  sexists, racist, transphobes, homophobes, neurophobes, people who disrespect sensitive people. If you joke about war/Zov/СВО
+  dni if youre under 14, or over 17
+  <br>
+
+<br>
+
+<details>
+  <summary><b>boundaries</b></summary>
+  <br>
+  im incredibly sentisive person. like, too much.
+  do not joke cruelly. i mean, insulting me/making SA jokes.
+  dont do this thing with passive agression w me, just talk to me normally if something's bothering you.
+  do not copy my avatars on pony town/cover my pony.
+</details>
+  
+</details>
+
+</div>
