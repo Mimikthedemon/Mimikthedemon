@@ -1,7 +1,7 @@
 <div align="center">
-<img src="https://github.com/Mimikthedemon/Mimikthedemon/blob/main/photo_2026-12-02_22-29-13.jpg?raw=true" width="500" />
+<img src="https://github.com/Mimikthedemon/Mimikthedemon/blob/main/photo_2026-12-02_22-29-13.jpg?raw=true" width="1000" />
 
-<br><br><br>
+<br><br>
   
 <div align="center">
 
