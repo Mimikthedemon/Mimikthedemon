@@ -1,4 +1,6 @@
-
+<p align="center">
+  ━━━━━━ ◦ ❖ ◦ ━━━━━━
+</p>
   
 <div align="center">
 
@@ -13,6 +15,9 @@
 <img src="ссылка_на_гифку_2.gif" width="120" />
 
 <br><br>
+<p align="center">
+  ━━━━━━ ◦ ❖ ◦ ━━━━━━
+</p>
 
 <details>
   <summary><b>About my selfsona (Mimik)</b></summary>
@@ -28,6 +33,9 @@ Mimik has been my selfsona for guite long time, love him so much!!
     fun fact!: i have a lot versions of Mimik. Mimik DJ, Mimik doctor, Mimik emo, etc.
 </details>
 
+<p align="center">
+  ━━━━━━ ◦ ❖ ◦ ━━━━━━
+</p>
 
 <details>
   <summary><b>About me</b></summary>
@@ -39,6 +47,9 @@ Mimik has been my selfsona for guite long time, love him so much!!
 </details>
 
 <br>
+<p align="center">
+  ━━━━━━ ◦ ❖ ◦ ━━━━━━
+</p>
 
 <details>
   <summary><b>Interests</b></summary>
@@ -49,6 +60,9 @@ Mimik has been my selfsona for guite long time, love him so much!!
 </details>
 
 <br>
+<p align="center">
+  ━━━━━━ ◦ ❖ ◦ ━━━━━━
+</p>
 
 <details>
   <summary><b>DNI (Do Not Interact)</b></summary>
@@ -57,6 +71,9 @@ Mimik has been my selfsona for guite long time, love him so much!!
   <br>
 
 <br>
+<p align="center">
+  ━━━━━━ ◦ ❖ ◦ ━━━━━━
+</p>
 
 <details>
   <summary><b>boundaries</b></summary>
@@ -67,11 +84,10 @@ Mimik has been my selfsona for guite long time, love him so much!!
   do not copy my avatars on pony town/cover my pony.
 </details>
   
-</details>
+<p align="center">
+  ━━━━━━ ◦ ❖ ◦ ━━━━━━
+</p>
 
-</div>
-
-<div align="center">
 
   <!-- Ряд из картинок/гифок -->
 
