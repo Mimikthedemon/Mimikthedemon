@@ -84,14 +84,8 @@ Mimik has been my selfsona for guite long time, love him so much!!
   do not copy my avatars on pony town/cover my pony.
   GO AWAY IF YOU GONNA CRITIQUE MY ART, OR MY MUSIC TASTE, OR WHATEVER I LOVE!!! 
 </details>
-  
-<p align="center">
-  ━━━━━━ ◦ ❖ ◦ ━━━━━━
-</p>
-<details>
-<br>
 
-</p>
+  <br>
 <p align="center">
   ━━━━━━ ◦ ❖ ◦ ━━━━━━
 </p>
