@@ -67,7 +67,7 @@ Mimik has been my selfsona for guite long time, love him so much!!
 <details>
   <summary><b>DNI (Do Not Interact)</b></summary>
   sexists, racist, transphobes, homophobes, neurophobes, people who disrespect sensitive people. If you joke about war/Zov/СВО
-  dni if youre under 14, or over 17
+  dni if youre under 14, or over 17. dni if you think i'd trust you instantly. do not even come close if youre a toxic person!!
   <br>
 
 <br>
