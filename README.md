@@ -105,3 +105,66 @@
   <br>
   w2i, i might not notice your message in global chat!
 </details>
+
+<br>
+<p align="center">
+  ━━━━━━ ◦ ❖ ◦ ━━━━━━
+</p>
+
+<details>
+  <summary><b>My vibes</b></summary>
+  <br>
+
+  <!-- Блок 1: Картинка слева, два трека лесенкой и мини-арт -->
+  <img src="https://github.com/Mimikthedemon/Mimikthedemon/blob/main/photo_1_2026-12-04_13-03-01.jpg?raw=true" width="145" align="left" />
+  <br>
+  &nbsp;&nbsp;&nbsp; 🎵 <a href="https://youtu.be"><b>PengoSolvent - I'd trust you</b></a>
+  <br><br>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 🎶 <a href="https://youtu.be"><b>PengoSolvent - silver thread, rusted needle</b></a>
+  <br><br>
+  &nbsp;&nbsp;&nbsp;&nbsp; <img src="https://github.com/Mimikthedemon/Mimikthedemon/blob/main/photo_2_2026-12-04_13-03-01.jpg?raw=true" width="85" />
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <img src="https://github.com/Mimikthedemon/Mimikthedemon/blob/main/photo_3_2026-12-04_13-03-01.jpg?raw=true" width="105" />
+
+  <br clear="left"/><br>
+
+  <!-- Блок 2: Картинка справа, трек и разбросанные картинки -->
+  <img src="https://github.com/Mimikthedemon/Mimikthedemon/blob/main/photo_4_2026-12-04_13-03-01.jpg?raw=true" width="160" align="right" />
+  <p align="right">
+    <br>
+    🎧 <a href="https://youtu.be"><b>PengoSolvent - bridgefall</b></a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <br><br>
+    <img src="https://github.com/Mimikthedemon/Mimikthedemon/blob/main/photo_5_2026-12-04_13-03-01.jpg?raw=true" width="110" /> &nbsp;&nbsp;&nbsp;
+    <img src="https://github.com/Mimikthedemon/Mimikthedemon/blob/main/photo_6_2026-12-04_13-03-01.jpg?raw=true" width="75" /> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  </p>
+
+  <br clear="right"/><br>
+
+  <!-- Блок 3: Центральный хаос -->
+  <div align="center">
+    <img src="https://github.com/Mimikthedemon/Mimikthedemon/blob/main/photo_7_2026-12-04_13-03-01.jpg?raw=true" width="95" />
+    &nbsp;&nbsp;&nbsp;&nbsp;
+    💿 <a href="https://youtu.be"><b>PengoSolvent - 9th chance</b></a>
+    &nbsp;&nbsp;&nbsp;
+    <img src="https://github.com/Mimikthedemon/Mimikthedemon/blob/main/photo_8_2026-12-04_13-03-01.jpg?raw=true" width="125" />
+    <br><br>
+    <img src="https://github.com/Mimikthedemon/Mimikthedemon/blob/main/photo_9_2026-12-04_13-03-01.jpg?raw=true" width="135" />
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <img src="https://github.com/Mimikthedemon/Mimikthedemon/blob/main/photo_10_2026-12-04_13-03-01.jpg?raw=true" width="90" />
+  </div>
+
+  <br><br>
+
+  <!-- Блок 4: Нижняя лесенка с последними треками и артами -->
+  <img src="https://github.com/Mimikthedemon/Mimikthedemon/blob/main/photo_11_2026-12-04_13-03-01.jpg?raw=true" width="115" align="left" />
+  <br>
+  &nbsp;&nbsp;&nbsp;&nbsp; 🎹 <a href="https://youtu.be"><b>PengoSolvent - playful bouncy excite (2013)</b></a>
+  <br><br>
+  <div align="right">
+    🌀 <a href="https://youtu.be"><b>PengoSolvent - the deeper you delve the Worse it will be friend :)</b></a> &nbsp;&nbsp;&nbsp;
+    <br><br>
+    <img src="https://github.com/Mimikthedemon/Mimikthedemon/blob/main/photo_2026-12-02_22-29-13.jpg?raw=true" width="120" /> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  </div>
+  <br clear="left"/>
+
+</details>
+
