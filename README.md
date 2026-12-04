@@ -89,6 +89,26 @@ Mimik has been my selfsona for guite long time, love him so much!!
   ━━━━━━ ◦ ❖ ◦ ━━━━━━
 </p>
 
+<br>
+<p align="center">
+  ━━━━━━ ◦ ❖ ◦ ━━━━━━
+</p>
+
+<details>
+  <summary><b>Pony town</b></summary>
+  <br>
+mostly, i sit there all day! with my dear friend Dunsti. 
+   <br>
+  #1 russian server - at the spawn
+   <br>
+  Safe server - near the bakery.
+   <br>
+  int freely! but please be respectful to me and my boundaries!
+  <br>
+  с+h but DO NOT COVER! if i want to be covered, i'll come up to you myself.
+  <br>
+  w2i, i might not notice your massage in global chat!
+</details>
 
   <!-- Ряд из картинок/гифок -->
 
