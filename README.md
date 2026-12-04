@@ -82,6 +82,7 @@ Mimik has been my selfsona for guite long time, love him so much!!
   do not joke cruelly. i mean, insulting me/making SA jokes.
   dont do this thing with passive agression w me, just talk to me normally if something's bothering you.
   do not copy my avatars on pony town/cover my pony.
+  GO AWAY IF YOU GONNA CRITIQUE MY ART, OR MY MUSIC TASTE, OR WHATEVER I LOVE!!! 
 </details>
   
 <p align="center">
