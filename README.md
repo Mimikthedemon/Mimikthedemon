@@ -90,6 +90,8 @@ Mimik has been my selfsona for guite long time, love him so much!!
 </p>
 
 <br>
+
+</p>
 <p align="center">
   ━━━━━━ ◦ ❖ ◦ ━━━━━━
 </p>
