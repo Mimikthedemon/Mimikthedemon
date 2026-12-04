@@ -74,13 +74,4 @@ Mimik has been my selfsona for guite long time, love him so much!!
 <div align="center">
 
   <!-- Ряд из картинок/гифок -->
-  <img src="https://github.com/Mimikthedemon/Mimikthedemon/blob/main/pony-town-DISCARD%20(toons%20universe)-applause-blinking-padded-4x.gif?raw=true" width="120" />
-  <img src="https://github.com/Mimikthedemon/Mimikthedemon/blob/main/pony-town-lets%20FACT-applause-blinking-padded-4x.gif?raw=true" width="120" />
-   <img src="https://github.com/Mimikthedemon/Mimikthedemon/blob/main/pony-town-chiptune%20in%20person%20(%20Kitsune%C2%B2)-applause-blinking-padded-4x.gif?raw=true" width="120" />
-  <img src="https://github.com/Mimikthedemon/Mimikthedemon/blob/main/pony-town-King%20Deer%20(PengoSolvent's%20oc)-applause-blinking-padded-4x.gif?raw=true" width="120" />
-   <img src="https://github.com/Mimikthedemon/Mimikthedemon/blob/main/pony-town-Melancholy-applause-blinking-padded-4x.gif?raw=true" width="120" />
-  <img src="https://github.com/Mimikthedemon/Mimikthedemon/blob/main/pony-town-black%20lesbian-applause-blinking-padded-4x.gif?raw=true" width="120" />
-     <img src="https://github.com/Mimikthedemon/Mimikthedemon/blob/main/pony-town-baby%20so%20hardcore-applause-blinking-padded-4x.gif?raw=true" width="120" />
-  <img src="https://github.com/Mimikthedemon/Mimikthedemon/blob/main/pony-town-%D0%BF%D1%82%D0%B8%D1%86%D0%B0%20%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D1%83%D0%BD%20%D0%BE%D1%82%D0%BB%D0%B8%D1%87%D0%B0%D0%B5%D1%82%D1%81%D1%8F%20%D1%83%D0%BC%D0%BE%D0%BC-applause-blinking-padded-4x.gif?raw=true" width="120" />
-  <img src="https://github.com/Mimikthedemon/Mimikthedemon/blob/main/pony-town-roll%20the%20bass!!%20W2I-applause-blinking-padded-4x.gif?raw=true" width="120" />
-  <img src="https://github.com/Mimikthedemon/Mimikthedemon/blob/main/pony-town-Renard%20(c%20+%20h%20+%20k)%20int%20freely!-applause-blinking-padded-4x.gif?raw=true" width="120" />
+
