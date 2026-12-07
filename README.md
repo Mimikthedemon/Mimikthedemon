@@ -6,7 +6,7 @@
   <br>
   Mimik has been my selfsona for quite long time, love him so much!!
   <div align="center">
-    <img src="https://github.com/Mimikthedemon/Mimikthedemon/blob/main/photo_2026-12-07_17-49-33-keyed.png?raw=true" width="600" />
+    <img src="https://github.com/Mimikthedemon/Mimikthedemon/blob/main/photo_2026-12-07_17-49-33-keyed.png?raw=true" width="400" />
   </div>
   <br>
   his horns are slightly asymmetrical on purpose! symbolization of that nobody's perfect! even this little devil
