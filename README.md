@@ -6,8 +6,7 @@
   <br>
   Mimik has been my selfsona for quite long time, love him so much!!
   <div align="center">
-    <img src="https://github.com/Mimikthedemon/Mimikthedemon/blob/main/photo_2026-12-02_22-28-18.jpg?raw=true" width="120" />
-    <img src="https://github.com/Mimikthedemon/Mimikthedemon/blob/main/photo_2026-12-02_22-28-00.jpg?raw=true" width="120" />
+    <img src="https://github.com/Mimikthedemon/Mimikthedemon/blob/main/photo_2026-12-07_17-49-33-keyed.png?raw=true" width="120" />
     <img src="https://raw.githubusercontent.com/Mimikthedemon/Mimikthedemon/refs/heads/main/pony-town-%D0%BC%D0%B8%D0%BC%D0%B8%D0%BA%20%D1%85%D0%BE%D1%80%D0%BE%D1%88%D0%B8%D0%B9%20%D0%BC%D0%B0%D0%BB%D1%8C%D1%87%D0%B8%D0%BA-applause-blinking-padded-4x.gif" width="120" />
   </div>
   <br>
