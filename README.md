@@ -1,23 +1,5 @@
-
-
-<p align="center">
-  ━━━━━━ ◦ ❖ ◦ ━━━━━━
-</p>
-  
-<div align="center">
-  <!-- Ряд из картинок/гифок -->
-  <img src="https://github.com/Mimikthedemon/Mimikthedemon/blob/main/pony-town-%D0%BC%D0%B8%D0%BC%D0%B8%D0%BA%20%D1%85%D0%BE%D1%80%D0%BE%D1%88%D0%B8%D0%B9%20%D0%BC%D0%B0%D0%BB%D1%8C%D1%87%D0%B8%D0%BA-applause-blinking-padded-4x.gif?raw=true" width="120" />
-  <img src="https://github.com/Mimikthedemon/Mimikthedemon/blob/main/pony-town-223%20-%20Pengosolvent-applause-blinking-padded-4x.gif?raw=true" width="120" />
-  <img src="https://github.com/Mimikthedemon/Mimikthedemon/blob/main/pony-town-IKNOWWHOIWANTTOTAKEMEHOME-applause-blinking-padded-4x.gif?raw=true" width="120" />
-  <img src="https://github.com/Mimikthedemon/Mimikthedemon/blob/main/pony-town-mimAIk-MODEL-355-applause-blinking-padded-4x.gif?raw=true" width="120" />
-  <img src="https://github.com/Mimikthedemon/Mimikthedemon/blob/main/pony-town-%D0%BC%D0%B8%D0%BC%D0%B8%D0%BA%20%D1%8D%D0%BC%D0%BE%20%D0%BB%D0%B5%D1%81%D0%B1%D0%B8%D1%8F%D0%BD%D0%BA%D0%B0-applause-blinking-padded-4x.gif?raw=true" width="120" />
-  <img src="https://github.com/Mimikthedemon/Mimikthedemon/blob/main/pony-town-%D0%BD%D0%B5%D0%B3%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D1%8B%D0%B9%20%D0%BC%D0%B8%D0%BC%D0%B8%D0%BA-applause-blinking-padded-4x.gif?raw=true" width="120" />
-</div>
-
-<br><br>
-<p align="center">
-  ━━━━━━ ◦ ❖ ◦ ━━━━━━
-</p>
+<!-- Вертикальный арт слева (все вкладки ниже автоматически встанут справа от него) -->
+<img src="ССЫЛКА_НА_ВАШ_ВЕРТИКАЛЬНЫЙ_АРТ" width="260" align="left" />
 
 <details>
   <summary><b>About my selfsona (Mimik)</b></summary>
@@ -32,11 +14,19 @@
   his horns are slightly asymmetrical on purpose! symbolization of that nobody's perfect! even this little devil
   <br>
   fun fact!: i have a lot versions of Mimik. Mimik DJ, Mimik doctor, Mimik emo, etc.
+  <br><br>
+  <!-- Перенесенные скины из Pony Town -->
+  <div align="center">
+    <img src="https://github.com/Mimikthedemon/Mimikthedemon/blob/main/pony-town-%D0%BC%D0%B8%D0%BC%D0%B8%D0%BA%20%D1%85%D0%BE%D1%80%D0%BE%D1%88%D0%B8%D0%B9%20%D0%BC%D0%B0%D0%BB%D1%8C%D1%87%D0%B8%D0%BA-applause-blinking-padded-4x.gif?raw=true" width="95" />
+    <img src="https://github.com/Mimikthedemon/Mimikthedemon/blob/main/pony-town-223%20-%20Pengosolvent-applause-blinking-padded-4x.gif?raw=true" width="95" />
+    <img src="https://github.com/Mimikthedemon/Mimikthedemon/blob/main/pony-town-IKNOWWHOIWANTTOTAKEMEHOME-applause-blinking-padded-4x.gif?raw=true" width="95" />
+    <img src="https://github.com/Mimikthedemon/Mimikthedemon/blob/main/pony-town-mimAIk-MODEL-355-applause-blinking-padded-4x.gif?raw=true" width="95" />
+    <img src="https://github.com/Mimikthedemon/Mimikthedemon/blob/main/pony-town-%D0%BC%D0%B8%D0%BC%D0%B8%D0%BA%20%D1%8D%D0%BC%D0%BE%20%D0%BB%D0%B5%D1%81%D0%B1%D0%B8%D1%8F%D0%BD%D0%BA%D0%B0-applause-blinking-padded-4x.gif?raw=true" width="95" />
+    <img src="https://github.com/Mimikthedemon/Mimikthedemon/blob/main/pony-town-%D0%BD%D0%B5%D0%B3%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D1%8B%D0%B9%20%D0%BC%D0%B8%D0%BC%D0%B8%D0%BA-applause-blinking-padded-4x.gif?raw=true" width="95" />
+  </div>
 </details>
 
-<p align="center">
-  ━━━━━━ ◦ ❖ ◦ ━━━━━━
-</p>
+<br>
 
 <details>
   <summary><b>About me</b></summary>
@@ -48,9 +38,6 @@
 </details>
 
 <br>
-<p align="center">
-  ━━━━━━ ◦ ❖ ◦ ━━━━━━
-</p>
 
 <details>
   <summary><b>Interests</b></summary>
@@ -61,9 +48,6 @@
 </details>
 
 <br>
-<p align="center">
-  ━━━━━━ ◦ ❖ ◦ ━━━━━━
-</p>
 
 <details>
   <summary><b>DNI (Do Not Interact)</b></summary>
@@ -73,9 +57,6 @@
 </details>
 
 <br>
-<p align="center">
-  ━━━━━━ ◦ ❖ ◦ ━━━━━━
-</p>
 
 <details>
   <summary><b>boundaries</b></summary>
@@ -88,9 +69,6 @@
 </details>
 
 <br>
-<p align="center">
-  ━━━━━━ ◦ ❖ ◦ ━━━━━━
-</p>
 
 <details>
   <summary><b>Pony town</b></summary>
@@ -109,15 +87,11 @@
 </details>
 
 <br>
-<p align="center">
-  ━━━━━━ ◦ ❖ ◦ ━━━━━━
-</p>
 
 <details>
   <summary><b>My vibes</b></summary>
   <br>
-
-  <!-- Блок 1: Картинка слева, два трека лесенкой и мини-арт -->
+  <!-- Ваш блок My vibes без изменений -->
   <img src="https://github.com/Mimikthedemon/Mimikthedemon/blob/main/photo_1_2026-12-04_13-03-01.jpg?raw=true" width="145" align="left" />
   <br>
   &nbsp;&nbsp;&nbsp; 🎵 <a href="https://youtu.be"><b>PengoSolvent - I'd trust you</b></a>
@@ -129,7 +103,6 @@
 
   <br clear="left"/><br>
 
-  <!-- Блок 2: Картинка справа, трек и разбросанные картинки -->
   <img src="https://github.com/Mimikthedemon/Mimikthedemon/blob/main/photo_4_2026-12-04_13-03-01.jpg?raw=true" width="160" align="right" />
   <p align="right">
     <br>
@@ -141,7 +114,6 @@
 
   <br clear="right"/><br>
 
-  <!-- Блок 3: Центральный хаос -->
   <div align="center">
     <img src="https://github.com/Mimikthedemon/Mimikthedemon/blob/main/photo_7_2026-12-04_13-03-01.jpg?raw=true" width="95" />
     &nbsp;&nbsp;&nbsp;&nbsp;
@@ -156,7 +128,6 @@
 
   <br><br>
 
-  <!-- Блок 4: Нижняя лесенка с последними треками и артами -->
   <img src="https://github.com/Mimikthedemon/Mimikthedemon/blob/main/photo_11_2026-12-04_13-03-01.jpg?raw=true" width="115" align="left" />
   <br>
   &nbsp;&nbsp;&nbsp;&nbsp; 🎹 <a href="https://youtu.be"><b>PengoSolvent - playful bouncy excite (2013)</b></a>
@@ -167,5 +138,7 @@
     <img src="https://github.com/Mimikthedemon/Mimikthedemon/blob/main/photo_2026-12-02_22-29-13.jpg?raw=true" width="120" /> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   </div>
   <br clear="left"/>
-
 </details>
+
+<!-- Сброс обтекания в самом конце, чтобы нижний контент не съезжал -->
+<br clear="left"/>
