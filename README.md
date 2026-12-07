@@ -1,5 +1,5 @@
 <!-- Вертикальный арт слева (все вкладки ниже автоматически встанут справа от него) -->
-<img src="https://github.com/Mimikthedemon/Mimikthedemon/blob/main/photo_2026-12-07_14-39-20-keyed.png?raw=true" width="500" align="left" />
+<img src="https://github.com/Mimikthedemon/Mimikthedemon/blob/main/photo_2026-12-07_14-39-20-keyed.png?raw=true" width="300" align="left" />
 
 <details>
   <summary><b>About my selfsona (Mimik)</b></summary>
