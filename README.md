@@ -71,7 +71,7 @@
 <details>
   <summary><b>Pony town</b></summary>
   <br>
-  mostly, i sit there all day! with my dear friend Dunsti. 
+  mostly, i sit there all day! with my dear partner Dunsti. 
   <br>
   #1 russian server - at the spawn
   <br>
